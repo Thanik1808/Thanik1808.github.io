@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thanik Plabsongkram | Full-stack Developer and Marketer</title>
+<meta name="description" content="Thanik Plabsongkram: full-stack developer and marketer with 3 years of experience helping run an online store. IT student at Udon Thani Rajabhat University.">
+<meta property="og:title" content="Thanik Plabsongkram | Full-stack Developer and Marketer">
+<meta property="og:description" content="Full-stack developer and marketer. Creator of DeezTea, an online tea store.">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --bg:#eef2ec; --surface:#fbfcfa; --ink:#1b2a22; --muted:#55645b;
+  --line:#cfd9cf; --accent:#3f6b2f; --accent-ink:#ffffff;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121a15; --surface:#18221c; --ink:#e6eee6; --muted:#9db0a2; --line:#2b3a31; --accent:#9ccf7c; --accent-ink:#10200a}}
+:root[data-theme="dark"]{--bg:#121a15; --surface:#18221c; --ink:#e6eee6; --muted:#9db0a2; --line:#2b3a31; --accent:#9ccf7c; --accent-ink:#10200a}
+:root[data-theme="light"]{color-scheme:light}
+:root[data-theme="dark"]{color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Noto Sans Thai","Segoe UI",system-ui,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:860px;margin:0 auto;padding:0 22px}
+header.hero{padding:88px 0 64px;border-bottom:1px solid var(--line)}
+.hero h1{font:700 clamp(2.4rem,7vw,4.4rem)/1.05 Georgia,"Times New Roman",serif;margin:0 0 6px;letter-spacing:-.01em}
+.hero .role{font-size:1.25rem;color:var(--accent);font-weight:600;margin:0 0 18px}
+.hero p.lead{max-width:34em;color:var(--muted);margin:0 0 28px}
+.btn{display:inline-block;padding:11px 20px;border-radius:6px;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;margin-right:10px}
+.btn.alt{background:transparent;color:var(--accent);border:1.5px solid var(--accent)}
+nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav .wrap{display:flex;gap:20px;overflow-x:auto;padding-top:12px;padding-bottom:12px}
+nav a{color:var(--muted);text-decoration:none;white-space:nowrap;font-size:.95rem}
+nav a:hover{color:var(--accent)}
+section{padding:56px 0;border-bottom:1px solid var(--line)}
+h2{font:700 1.8rem/1.2 Georgia,serif;margin:0 0 20px}
+h3{margin:0 0 4px;font-size:1.1rem}
+.meta{color:var(--muted);font-size:.95rem;margin:0}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.skills div{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px 18px}
+.skills h3{font-size:1rem;color:var(--accent)}
+.skills ul{margin:6px 0 0;padding-left:18px}
+.project{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:6px;padding:22px 24px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0;padding:0;list-style:none}
+.tags li{border:1px solid var(--line);border-radius:99px;padding:2px 12px;font-size:.88rem;color:var(--muted)}
+.edu{display:grid;gap:18px}
+.edu ul{margin:6px 0 0;padding-left:18px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px}
+dl{margin:0}
+dt{font-weight:600;margin-top:10px}
+dd{margin:0;color:var(--muted);word-break:break-word}
+footer{padding:32px 0 48px;color:var(--muted);font-size:.9rem}
+.hero .wrap{display:grid;grid-template-columns:1fr 280px;gap:40px;align-items:center}
+.hero img.me{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:10px;border:1px solid var(--line)}
+.shot{width:100%;height:auto;border-radius:6px;border:1px solid var(--line);margin:14px 0 4px;display:block}
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:22px}
+.certs figure{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:12px}
+.certs img{width:100%;height:auto;display:block;border-radius:4px}
+.certs figcaption{margin-top:8px;font-size:.92rem;color:var(--muted)}
+@media (max-width:700px){.hero .wrap{grid-template-columns:1fr}.hero .photo{max-width:240px;order:-1}header.hero{padding-top:48px}}
+.photo{position:relative}
+.photo::before{content:"";position:absolute;inset:14px -14px -14px 14px;border:2px solid var(--accent);border-radius:10px;z-index:0}
+.photo img.me{position:relative;z-index:1;display:block}
+.badge{position:absolute;z-index:2;left:-18px;bottom:22px;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:8px 16px 8px 14px;font-size:.9rem;font-weight:600;box-shadow:0 6px 18px rgba(0,0,0,.14);display:flex;align-items:center;gap:8px}
+.badge i{width:10px;height:10px;border-radius:50%;background:#2fb344;box-shadow:0 0 0 0 rgba(47,179,68,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(47,179,68,0)}100%{box-shadow:0 0 0 0 rgba(47,179,68,0)}}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.hero .wrap>div>*{animation:rise .7s both}
+.hero .wrap>div>*:nth-child(2){animation-delay:.1s}.hero .wrap>div>*:nth-child(3){animation-delay:.2s}.hero .wrap>div>*:nth-child(4){animation-delay:.3s}
+.photo{animation:rise .8s .2s both}
+.btn{transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 8px 18px rgba(63,107,47,.35)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding:30px 0;border-bottom:1px solid var(--line)}
+.stats div{text-align:center}
+.stats b{display:block;font:700 2.2rem/1.1 Georgia,serif;color:var(--accent)}
+.stats span{color:var(--muted);font-size:.92rem}
+.project{transition:transform .25s,box-shadow .25s}
+.project:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(0,0,0,.12)}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s,transform .6s}
+.reveal.in{opacity:1;transform:none}
+.cta{background:var(--accent);color:var(--accent-ink);border-radius:12px;padding:40px 28px;text-align:center;margin:56px 0}
+.cta h2{margin:0 0 8px;color:inherit}
+.cta p{margin:0 auto 22px;max-width:30em;opacity:.92}
+.cta .btn{background:var(--accent-ink);color:var(--accent)}
+.cta .btn.alt{background:transparent;color:var(--accent-ink);border-color:var(--accent-ink)}
+.float{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:9;background:#25a244;color:#fff;text-decoration:none;font-weight:600;padding:12px 18px;border-radius:99px;box-shadow:0 8px 20px rgba(0,0,0,.25);transition:transform .2s}
+.float:hover{transform:scale(1.06)}
+.tools{margin-left:auto;display:flex;gap:8px;flex-shrink:0;padding-left:12px;position:sticky;right:0;background:var(--bg)}
+.tools button{font:inherit;font-size:.88rem;font-weight:600;cursor:pointer;color:var(--ink);background:var(--surface);border:1px solid var(--line);padding:5px 12px;border-radius:99px}
+.tools .lang{display:flex;padding:0;overflow:hidden}
+.tools .lang button{border:0;border-radius:0;background:transparent}
+.tools .lang button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
+.tools button:hover{border-color:var(--accent)}
+@media (max-width:700px){.badge{left:8px}.photo::before{inset:10px -8px -10px 8px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Sections">
+  <div class="wrap">
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
+    <a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a>
+    <div class="tools"><div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="th" aria-pressed="false">ไทย</button></div><button type="button" id="theme" aria-label="Switch to dark mode">☾</button></div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+   <div>
+    <h1>Thanik Plabsongkram</h1>
+    <p class="role">Full-stack Developer and Marketer</p>
+    <p class="lead">I build websites and help online stores sell. I have spent 3 years helping run an online store, covering both the code and the customers.</p>
+    <a class="btn" href="#projects">See my project</a>
+    <a class="btn alt" href="#contact">Contact me</a>
+   </div>
+   <div class="photo"><img class="me" src="assets/profile.jpg" width="480" height="600" alt="Portrait of Thanik Plabsongkram"><span class="badge"><i></i>Open to opportunities</span></div>
+  </div>
+</header>
+
+<div class="wrap stats">
+  <div><b data-n="3">0</b><span>years in online store work</span></div>
+  <div><b>C1</b><span>English, EF SET</span></div>
+  <div><b>1</b><span>live store built: DeezTea</span></div>
+</div>
+
+<main class="wrap">
+
+<section id="about">
+  <h2>About me</h2>
+  <p>I am an Information Technology student who loves technology and new things. For me, learning never stops at one topic, so I keep picking up new tools and skills, from code to design to marketing.</p>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div><h3>Development</h3><ul><li>Full-stack development</li><li>Website frameworks</li><li>C#</li><li>Java</li><li>PHP</li><li>SQL</li></ul></div>
+    <div><h3>Design and marketing</h3><ul><li>Graphic design</li><li>Online store marketing</li></ul></div>
+    <div><h3>Work</h3><ul><li>Customer service</li><li>Microsoft tools</li></ul></div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <article class="project">
+    <h3>DeezTea</h3>
+    <p class="meta">Online tea store</p>
+    <p>An online store for tea. I worked on both the website and how it is marketed to customers.</p>
+    <img class="shot" src="assets/deeztea.jpg" width="1200" height="675" loading="lazy" alt="DeezTea home page showing a green tea field and the headline about natural green tea">
+    <ul class="tags"><li>Full-stack</li><li>E-commerce</li><li>Marketing</li></ul>
+    <!-- Add your links here, for example:
+    <p><a href="https://your-deeztea-link">Visit the store</a></p> -->
+  </article>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <h3>Online store assistant</h3>
+  <p class="meta">3 years</p>
+  <p>Helped operate an online store and its marketing, including customer service.</p>
+</section>
+
+<section id="education">
+  <h2>Education and certifications</h2>
+  <div class="edu">
+    <div><h3>Udon Thani Rajabhat University</h3><p class="meta">2023 – Present</p><p>Information Technology</p></div>
+    <div><h3>Khamsaen Wittayasan School</h3><p class="meta">2017 – 2023</p><p>Technology language</p></div>
+    <div><h3>Certifications</h3>
+      <ul><li>UDRU-ET: B2 level (Feb 2026)</li><li>EF SET: C1 level, 64/100 (Sep 2026)</li></ul></div>
+    <div><h3>Training</h3>
+      <ul><li>AI usage</li><li>Microsoft tools</li><li>Cybersecurity</li><li>CPR and AED</li></ul></div>
+  </div>
+  <div class="certs">
+    <figure><a href="assets/UDRU-ET_B2_Set2.pdf"><img src="assets/udru-et-b2.png" loading="lazy" alt="UDRU-ET B2 Upper-Intermediate certificate"></a><figcaption>UDRU-ET, B2 Upper-Intermediate, issued Feb 21, 2026</figcaption></figure>
+    <figure><a href="assets/EF_SET_Certificate.pdf"><img src="assets/ef-set-c1.png" loading="lazy" alt="EF SET C1 Advanced certificate"></a><figcaption>EF SET, C1 Advanced, 64/100. <a href="https://cert.efset.org/Tw3AHy">Verify online</a></figcaption></figure>
+  </div>
+</section>
+
+<div class="cta reveal">
+  <h2>Need a developer who also understands selling?</h2>
+  <p>I can help build your website and market your online store. Send me a message and I will reply.</p>
+  <a class="btn" href="mailto:67040233128@udru.ac.th">Email me</a>
+  <a class="btn alt" href="https://wa.me/660933808738">Chat on WhatsApp</a>
+</div>
+
+<section id="contact" style="border-bottom:0">
+  <h2>Contact</h2>
+  <div class="cols">
+    <dl>
+      <dt>Email</dt><dd><a href="mailto:67040233128@udru.ac.th">67040233128@udru.ac.th</a></dd>
+      <dt>Phone</dt><dd><a href="tel:+66933808738">093-380-8738</a></dd>
+    </dl>
+    <dl>
+      <dt>WhatsApp</dt><dd><a href="https://wa.me/660933808738">+66 093-380-8738</a></dd>
+      <dt>Facebook</dt><dd data-keep>Thanik Plabsongkram</dd>
+    </dl>
+  </div>
+</section>
+
+</main>
+
+<footer><div class="wrap">© 2026 Thanik Plabsongkram</div></footer>
+<a class="float" href="https://wa.me/660933808738" aria-label="Chat on WhatsApp">Chat with me</a>
+<script>
+(function(){
+  var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  var n=document.querySelector('[data-n]');
+  if(n){var t=+n.dataset.n;if(reduce){n.textContent=t}else{var i=0,id=setInterval(function(){n.textContent=++i;if(i>=t)clearInterval(id)},350)}}
+  var els=document.querySelectorAll('main section, .reveal');
+  if(!('IntersectionObserver' in window)||reduce)return;
+  els.forEach(function(e){e.classList.add('reveal')});
+  var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
+<script>
+(function(){
+  var TH={"Thanik Plabsongkram": "ธนิก ปราบสงคราม", "Full-stack Developer and Marketer": "Full-stack Developer และนักการตลาด", "I build websites and help online stores sell. I have spent 3 years helping run an online store, covering both the code and the customers.": "ผมสร้างเว็บไซต์และช่วยให้ร้านค้าออนไลน์ขายได้ ผมมีประสบการณ์ 3 ปีในการช่วยดูแลร้านค้าออนไลน์ ทั้งด้านโค้ดและด้านลูกค้า", "See my project": "ดูโปรเจกต์ของผม", "Contact me": "ติดต่อผม", "Open to opportunities": "พร้อมรับโอกาสใหม่ๆ", "years in online store work": "ปีในงานร้านค้าออนไลน์", "English, EF SET": "ภาษาอังกฤษ (EF SET)", "live store built: DeezTea": "ร้านที่สร้างจริง: DeezTea", "About": "เกี่ยวกับ", "Skills": "ทักษะ", "Projects": "โปรเจกต์", "Experience": "ประสบการณ์", "Education": "การศึกษา", "Contact": "ติดต่อ", "About me": "เกี่ยวกับผม", "I am an Information Technology student who loves technology and new things. For me, learning never stops at one topic, so I keep picking up new tools and skills, from code to design to marketing.": "ผมเป็นนักศึกษาสาขาเทคโนโลยีสารสนเทศ ที่สนใจเทคโนโลยีและสิ่งใหม่ๆ สำหรับผม การเรียนรู้ไม่เคยหยุดอยู่ที่เรื่องใดเรื่องหนึ่ง ผมจึงเรียนรู้เครื่องมือและทักษะใหม่ๆ อยู่เสมอ ตั้งแต่การเขียนโค้ด การออกแบบ ไปจนถึงการตลาด", "Development": "การพัฒนา", "Full-stack development": "การพัฒนา Full-stack", "Website frameworks": "Website Frameworks", "Design and marketing": "การออกแบบและการตลาด", "Graphic design": "การออกแบบกราฟิก", "Online store marketing": "การตลาดร้านค้าออนไลน์", "Work": "การทำงาน", "Customer service": "งานบริการลูกค้า", "Microsoft tools": "เครื่องมือ Microsoft", "Online tea store": "ร้านชาออนไลน์", "An online store for tea. I worked on both the website and how it is marketed to customers.": "ร้านค้าออนไลน์สำหรับขายชา ผมดูแลทั้งตัวเว็บไซต์และการทำการตลาดเพื่อเข้าถึงลูกค้า", "E-commerce": "อีคอมเมิร์ซ", "Marketing": "การตลาด", "Online store assistant": "ผู้ช่วยร้านค้าออนไลน์", "3 years": "3 ปี", "Helped operate an online store and its marketing, including customer service.": "ช่วยดูแลการทำงานของร้านค้าออนไลน์และการตลาด รวมถึงงานบริการลูกค้า", "Education and certifications": "การศึกษาและใบรับรอง", "Udon Thani Rajabhat University": "มหาวิทยาลัยราชภัฏอุดรธานี", "2023 – Present": "2023 – ปัจจุบัน", "Information Technology": "เทคโนโลยีสารสนเทศ", "Khamsaen Wittayasan School": "โรงเรียนคำแสนวิทยาสัย", "Technology language": "สายเทคโนโลยีและภาษา", "Certifications": "ใบรับรอง", "UDRU-ET: B2 level (Feb 2026)": "UDRU-ET ระดับ B2 (ก.พ. 2026)", "EF SET: C1 level, 64/100 (Sep 2026)": "EF SET ระดับ C1 คะแนน 64/100 (ก.ย. 2026)", "Training": "การอบรม", "AI usage": "การใช้งาน AI", "Cybersecurity": "ความมั่นคงปลอดภัยไซเบอร์", "CPR and AED": "CPR และ AED", "UDRU-ET, B2 Upper-Intermediate, issued Feb 21, 2026": "UDRU-ET ระดับ B2 Upper-Intermediate ออกเมื่อ 21 ก.พ. 2026", "EF SET, C1 Advanced, 64/100.": "EF SET ระดับ C1 Advanced คะแนน 64/100", "Verify online": "ตรวจสอบออนไลน์", "Need a developer who also understands selling?": "ต้องการนักพัฒนาที่เข้าใจเรื่องการขายด้วยไหม?", "I can help build your website and market your online store. Send me a message and I will reply.": "ผมช่วยสร้างเว็บไซต์และทำการตลาดให้ร้านค้าออนไลน์ของคุณได้ ส่งข้อความมาหาผม แล้วผมจะตอบกลับ", "Email me": "อีเมลหาผม", "Chat on WhatsApp": "แชตทาง WhatsApp", "Email": "อีเมล", "Phone": "โทรศัพท์", "Chat with me": "แชตกับผม", "Portrait of Thanik Plabsongkram": "ภาพถ่ายของธนิก ปราบสงคราม", "DeezTea home page showing a green tea field and the headline about natural green tea": "หน้าแรกของ DeezTea เป็นภาพไร่ชาเขียวพร้อมหัวข้อเรื่องชาเขียวจากธรรมชาติ", "UDRU-ET B2 Upper-Intermediate certificate": "ใบรับรอง UDRU-ET ระดับ B2", "EF SET C1 Advanced certificate": "ใบรับรอง EF SET ระดับ C1"};
+  var root=document.documentElement,store={};
+  try{store=window.localStorage}catch(e){}
+  function get(k){try{return store.getItem(k)}catch(e){return null}}
+  function put(k,v){try{store.setItem(k,v)}catch(e){}}
+  var origTitle=document.title,metaD=document.querySelector('meta[name="description"]'),origDesc=metaD.content;
+  var nodes=[],walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+  while(walker.nextNode()){var nd=walker.currentNode,t=nd.nodeValue.trim();
+    if(t&&TH[t]&&!nd.parentNode.closest('[data-keep],script')){nodes.push({n:nd,en:nd.nodeValue,th:nd.nodeValue.replace(t,TH[t])})}}
+  var alts=[].slice.call(document.querySelectorAll('img[alt]')).filter(function(i){return TH[i.alt]}).map(function(i){return {i:i,en:i.alt,th:TH[i.alt]}});
+  var tn=document.querySelector('[data-n]');
+  function setLang(l){
+    nodes.forEach(function(o){if(o.n!==tn.firstChild)o.n.nodeValue=l==='th'?o.th:o.en});
+    alts.forEach(function(o){o.i.alt=l==='th'?o.th:o.en});
+    root.lang=l;
+    document.title=l==='th'?"ธนิก ปราบสงคราม | Full-stack Developer และนักการตลาด":origTitle;
+    metaD.content=l==='th'?"ธนิก ปราบสงคราม: Full-stack Developer และนักการตลาด มีประสบการณ์ 3 ปีในการช่วยดูแลร้านค้าออนไลน์ นักศึกษาเทคโนโลยีสารสนเทศ มหาวิทยาลัยราชภัฏอุดรธานี":origDesc;
+    document.querySelectorAll('[data-lang]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.lang===l)});
+    put('lang',l);
+  }
+  document.querySelectorAll('[data-lang]').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.lang)})});
+  var tb=document.getElementById('theme');
+  function dark(){return root.dataset.theme?root.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches}
+  function paint(){var d=dark();tb.textContent=d?'☀':'☾';tb.setAttribute('aria-label',d?'Switch to light mode':'Switch to dark mode')}
+  var st=get('theme');if(st)root.dataset.theme=st;paint();
+  tb.addEventListener('click',function(){var n=dark()?'light':'dark';root.dataset.theme=n;put('theme',n);paint()});
+  var sl=get('lang')||((navigator.language||'').slice(0,2)==='th'?'th':'en');
+  if(sl==='th')setLang('th');
+})();
+</script>
+</body>
+</html>
